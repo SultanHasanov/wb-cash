@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет ПВЗ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="login" class="auth-shell">
+    <form class="auth-panel" id="loginForm">
+      <div class="auth-mark">ПВЗ</div>
+      <h1>Кабинет ПВЗ</h1>
+      <div id="loginMsg"></div>
+      <label for="pwd">Пароль</label>
+      <input type="password" id="pwd" autocomplete="current-password">
+      <button class="btn primary wide" type="submit">Войти</button>
+    </form>
+  </div>
+
+  <div id="app" class="app" style="display:none">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">ПВЗ</div>
+        <div>
+          <h1>Кабинет ПВЗ</h1>
+          <div class="sub" id="appSummary">Загрузка...</div>
+        </div>
+      </div>
+      <button class="icon-btn text-btn" id="logoutBtn" type="button">Выйти</button>
+    </header>
+
+    <main class="wrap">
+      <nav class="steps" aria-label="Разделы">
+        <button class="step active" data-tab="pvz" type="button">
+          <span>1</span>
+          ПВЗ
+        </button>
+        <button class="step" data-tab="employees" type="button">
+          <span>2</span>
+          Сотрудники
+        </button>
+        <button class="step" data-tab="schedule" type="button">
+          <span>3</span>
+          График
+        </button>
+      </nav>
+
+      <div id="globalMsg" class="toast-zone"></div>
+
+      <section class="panel active" id="panel-pvz"></section>
+      <section class="panel" id="panel-employees"></section>
+      <section class="panel" id="panel-schedule"></section>
+    </main>
+  </div>
+
+  <script src="js/api.js" charset="UTF-8"></script>
+  <script src="js/time.js" charset="UTF-8"></script>
+  <script src="js/store.js" charset="UTF-8"></script>
+  <script src="js/admin.js" charset="UTF-8"></script>
+</body>
+</html>
